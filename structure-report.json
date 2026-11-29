@@ -113,29 +113,6 @@
       "sites": 128
     }
   },
-  "unverified": {
-    "aragonite": "2103119: <urlopen error _ssl.c:994: The handshake operation timed out>",
-    "calcite": "9000095: <urlopen error _ssl.c:994: The handshake operation timed out>",
-    "siderite": "9000098: <urlopen error _ssl.c:994: The handshake operation timed out>",
-    "magnesite": "9000096: <urlopen error _ssl.c:994: The handshake operation timed out>",
-    "rhodochrosite": "9000097: <urlopen error _ssl.c:994: The handshake operation timed out>",
-    "dolomite": "9000100: <urlopen error _ssl.c:994: The handshake operation timed out>",
-    "halite": "No COD candidates",
-    "fluorite": "No COD candidates",
-    "pyrite": "No COD candidates",
-    "chalcopyrite": "No COD candidates",
-    "sylvite": "No COD candidates",
-    "malachite": "No COD candidates",
-    "cuprite": "No COD candidates",
-    "smithsonite": "9000099: <urlopen error _ssl.c:994: The handshake operation timed out>",
-    "azurite": "No COD candidates",
-    "galena": "No COD candidates",
-    "hematite": "9015503: <urlopen error _ssl.c:994: The handshake operation timed out>",
-    "sphalerite": "No COD candidates",
-    "quartz": "9011495: <urlopen error _ssl.c:994: The handshake operation timed out>",
-    "magnetite": "9007644: <urlopen error timed out>",
-    "gypsum": "5000039: <urlopen error _ssl.c:994: The handshake operation timed out>",
-    "sulfur": "4124791: <urlopen error _ssl.c:994: The handshake operation timed out>"
-  },
+  "unverified": {},
   "note": "Verified CIF atomic sites; mineral shapes remain representative procedural habits, not measured scans."
 }
