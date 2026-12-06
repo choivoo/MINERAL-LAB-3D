@@ -113,6 +113,29 @@
       "sites": 128
     }
   },
-  "unverified": {},
+  "unverified": {
+    "aragonite": "2103119: <urlopen error timed out>",
+    "calcite": "9000095: <urlopen error timed out>",
+    "dolomite": "9000100: <urlopen error timed out>",
+    "magnesite": "9000096: <urlopen error timed out>",
+    "rhodochrosite": "9000097: <urlopen error timed out>",
+    "siderite": "9000098: <urlopen error timed out>",
+    "pyrite": "No COD candidates",
+    "fluorite": "No COD candidates",
+    "sylvite": "No COD candidates",
+    "halite": "No COD candidates",
+    "chalcopyrite": "No COD candidates",
+    "smithsonite": "9000099: <urlopen error timed out>",
+    "malachite": "No COD candidates",
+    "azurite": "No COD candidates",
+    "cuprite": "No COD candidates",
+    "hematite": "9015503: <urlopen error timed out>",
+    "galena": "No COD candidates",
+    "sphalerite": "No COD candidates",
+    "quartz": "9011495: <urlopen error timed out>",
+    "gypsum": "5000039: <urlopen error timed out>",
+    "magnetite": "9007644: <urlopen error timed out>",
+    "sulfur": "4124791: <urlopen error timed out>"
+  },
   "note": "Verified CIF atomic sites; mineral shapes remain representative procedural habits, not measured scans."
 }
